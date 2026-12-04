@@ -37,7 +37,7 @@ radial-gradient(900px 700px at 15% {85 if h<1500 else 70}%,{d['bg']}aa,transpare
 .logo{{position:absolute;top:70px;left:0;right:0;text-align:center;font:900 64px Unbounded;background:linear-gradient(180deg,#fff,#b9a8ff);-webkit-background-clip:text;color:transparent}}
 .logo em{{font-style:normal;background:linear-gradient(180deg,#ffe46b,#ff5fa2);-webkit-background-clip:text;color:transparent}}
 .tg{{position:absolute;top:150px;left:0;right:0;text-align:center;font:600 22px Outfit;letter-spacing:10px;opacity:.85}}
-.h{{position:absolute;top:215px;left:0;right:0;text-align:center;font:900 {96 if len(d['t'])<13 else 80 if len(d['t'])<17 else 66}px/1.05 Unbounded;letter-spacing:-2px;background:linear-gradient(90deg,{d['g']});-webkit-background-clip:text;color:transparent}}
+.h{{position:absolute;top:215px;left:0;right:0;padding-bottom:.2em;text-align:center;font:900 {96 if len(d['t'])<13 else 80 if len(d['t'])<17 else 66}px/1.05 Unbounded;letter-spacing:-2px;background:linear-gradient(90deg,{d['g']});-webkit-background-clip:text;color:transparent}}
 .sub{{position:absolute;top:330px;left:60px;right:60px;text-align:center;font:700 40px/1.25 Outfit}}
 .ring{{position:absolute;border-radius:50%;border:3px solid rgba(255,228,107,.35);left:130px;top:520px;width:820px;height:820px}}
 .orb{{position:absolute;border-radius:50%;box-shadow:0 0 40px currentColor}}
